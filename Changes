@@ -1,6 +1,9 @@
 Revision history for Perl extension Linux-Socket-Accept4
 
 {{$NEXT}}
+    - Require perl 5.24 or later (the oldest version the Perl toolchain supports)
+    - CI: test on perl 5.44, 5.42 and 5.24, pin GitHub Actions by SHA and
+      add Dependabot for them
 
 0.05 2015-01-18T02:27:08Z
     - Support FreeBSD(10.0 or higher). Thanks maxatome.
