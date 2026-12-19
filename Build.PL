@@ -25,7 +25,7 @@ my %args = (
     requires => {
         'Exporter' => '0',
         'parent' => '0',
-        'perl' => '5.010001',
+        'perl' => '5.024',
     },
 
     recommends => {
